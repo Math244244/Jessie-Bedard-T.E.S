@@ -1,2 +1,7 @@
 # Firebase cache
 .firebase/
+
+# Fichiers système (Windows / macOS / Google Drive)
+desktop.ini
+Thumbs.db
+.DS_Store
